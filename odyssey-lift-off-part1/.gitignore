@@ -1,0 +1,8 @@
+node_modules
+.DS_Store
+.env
+*/**/dist
+dist
+
+# Learners regenerate codegen output locally; final/ ships committed types.
+/client/src/__generated__/
